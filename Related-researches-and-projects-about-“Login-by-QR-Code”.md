@@ -1,4 +1,3 @@
-## Related researches and projects about “Login by QR Code” 
 ### Login Using QR Code
 Google Patents / US 20130219479 A1
 
