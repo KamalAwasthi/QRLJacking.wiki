@@ -1,4 +1,4 @@
-,,,Before we start we need to explain some frequently mentioned terms which are: QR Code, SSO and Clickjacking.
+Before we start we need to explain some frequently mentioned terms which are: QR Code, SSO and Clickjacking.
 
 ## What is QR Code?
 QR code (abbreviated from Quick Response Code) is the trademark for a type of matrix barcode (or two-dimensional barcode) first designed for the automotive industry in Japan. A barcode is a machine-readable optical label that contains information about the item to which it is attached. A QR code uses four standardized encoding modes (numeric, alphanumeric, byte/binary, and kanji) to efficiently store data; extensions may also be used.
