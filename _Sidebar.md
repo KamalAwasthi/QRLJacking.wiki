@@ -8,6 +8,7 @@ QRLJacking
 - [[Security vs Usability]]
 - [[Related researches and projects about “Login by QR Code”]]
 - [[QRLJacking Attack]]
+- [[QRLJacking Requirements]]
 - [[QRLJacking vs Clickjacking]]
 - [[Vulnerable Web Applications and Services]]
 - [[Recommendations and Mitigations]]
