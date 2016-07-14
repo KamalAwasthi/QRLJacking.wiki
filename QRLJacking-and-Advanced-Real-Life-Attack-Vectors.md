@@ -18,7 +18,7 @@ A well implemented Login by QR Code feature uses a base64 QR code image generate
 
 ## Non-secure Traffic over LAN 
 This is the coolest attack vector for attacking the local users which exploits the non secured websites over the Local Area Networks, The attacker here is performing MITM (Man in the Middle Attack) against his local area network, poisoning the traffic on the fly by injecting a JS file on every non secured web page resulting in what is clearly shown in figure(4) below.
-![](https://github.com/OWASP/QRLJacking/blob/master/blob/images/WhatsappSentBack.JPG?raw=true)
+![](https://github.com/OWASP/QRLJacking/blob/master/blob/images/PhishingPopup.JPG?raw=true)
 
 Figure(4) - A simple lightbox injected in Amazon’s http website asking the user to scan the QR Code to get a 1 Year as a free service of WhatsApp.
 
