@@ -1,5 +1,5 @@
 ##  QRLJacking and Advanced Real Life Attack Vectors
-As we all know, If we combined more than one attack vector together we can have a great result. QRLJacking attack can be combined with a powerful attack vectors and techniques to make it more reliable and trustworthy. Here are some examples:
+As we all know, If we combine more than one attack vector together we can have a greater result. QRLJacking attack can be combined with other powerful attack vectors and techniques to make it more reliable and trustworthy. Here are some examples:
 
 ## Social Engineering techniques (Targeted Attacks)
 A skilled social engineer attacker will find this mission easy to convince the victim to scan the QR Code by cloning the whole web application login page with an exact one but with his own attacker side QR Code.
