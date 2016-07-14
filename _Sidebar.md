@@ -3,7 +3,7 @@
 QRLJacking
 ===============
 
-- [[Introcution]]
+- [[Introduction]]
 - [[Abstraction]]
 - [[Security vs Usability]]
 - [[Related researches and projects about “Login by QR Code”]]
