@@ -7,3 +7,6 @@ Thanks to:
 - [Mostafa Kassem (@Zanzofily)](https://github.com/Zanzofily)
 - [Abdelrahman Shawky (@ShawkyZ)](https://github.com/ShawkyZ)
 - [Ahmed Elsobky (@0xSobky)](https://github.com/0xSobky)
+- [Ahmed Abbas (OWASP Sudan)](https://github.com/fiberghost)
+- Juan Carlos Mejia
+- Mohamed Elfateh (OWAP Egypt)
