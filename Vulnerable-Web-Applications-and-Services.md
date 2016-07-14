@@ -1,4 +1,3 @@
-## Vulnerable Web Applications and Services
 There is a lot of Huge web applications and Services are vulnerable till the date we wrote this paper. Some examples include, but not limited to:
 
 ### Chat Applications:
