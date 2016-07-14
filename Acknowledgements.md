@@ -8,5 +8,5 @@ Thanks to:
 - [Abdelrahman Shawky (@ShawkyZ)](https://github.com/ShawkyZ)
 - [Ahmed Elsobky (@0xSobky)](https://github.com/0xSobky)
 - [Ahmed Abbas (@Fiberghost)](https://github.com/fiberghost)
-- Juan Carlos Mejia (@Th3kr45h)
+- [Juan Carlos Mejia (@Th3kr45h)](https://github.com/th3kr45h)
 - Mohamed Elfateh (OWAP Egypt)
