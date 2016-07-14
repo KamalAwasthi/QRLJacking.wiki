@@ -8,13 +8,13 @@ The purposes of this added step is to make sure that scanned QR code is generate
 Figure(5) An illustration of the login process  [QR code login + Sound authentication] 
 
 ### The Attack Scenario (with the mitigation):
-1. Attacker visit the website and open a session.
+1. Attacker visits the website and opens a session.
 2. The Website Generates QR Code which holds a session key.
 3. Attacker crafts a phishing website with the received QR Code and sends it to the user.
-4. User scan the attacker's QR Code in the phishing website.
+4. User scans the attacker's QR Code in the phishing website.
 5. The mobile App generates the authentication sound and play it to the phishing website.
-6. The phishing website fails to process and capture the authentication audio as it require additional browser permissions.
-7. Even if the attacker tried to generate the authentication sound based on the (User ID) he still lacks the private key.
+6. The phishing website fails to process and capture the authentication audio as it requires additional browser permissions.
+7. Even if the attacker tries to generate the authentication sound based on the (User ID) he still lacks the private key.
 
 ![](https://github.com/OWASP/QRLJacking/blob/master/blob/images/AttackerScenario.JPG?raw=true)
 
