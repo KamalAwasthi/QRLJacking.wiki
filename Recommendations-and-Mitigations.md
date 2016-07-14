@@ -1,0 +1,22 @@
+## Recommendations and Mitigations
+One of the techniques to mitigate this kind of attack [And maintain the same usability level as to not require any additional interaction from the user other than scanning the QR ] is to added sound-based authentication step to the process , we have seen this kind of technology where it is possible to generate unique data and  convert it to audio that can be recognized back into its original form [[SlickLogin](http://www.slicklogin.com/) and [Sound-Proof](http://sound-proof.ch/)] so it is possible to include this technology in the process .
+
+The purposes of this added step is to make sure that scanned QR code is generated in the same physical location as the mobile device that is doing the scan and therefore eliminating the possibility or a remote attacker deceiving the user into scanning his qr code.
+
+![](https://github.com/OWASP/QRLJacking/blob/master/blob/images/NormalLoginScenario.JPG?raw=true)
+
+Figure(5) An illustration of the login process  [QR code login + Sound authentication] 
+
+### The Attack Scenario (with the mitigation):
+1. Attacker visit the website and open a session.
+2. The Website Generates QR Code which holds a session key.
+3. Attacker crafts a phishing website with the received QR Code and sends it to the user.
+4. User scan the attacker's QR Code in the phishing website.
+5. The mobile App generates the authentication sound and play it to the phishing website.
+6. The phishing website fails to process and capture the authentication audio as it require additional browser permissions.
+7. Even if the attacker tried to generate the authentication sound based on the (User ID) he still lacks the private key.
+
+![](https://github.com/OWASP/QRLJacking/blob/master/blob/images/AttackerScenario.JPG?raw=true)
+
+Figure(6) An illustration of the login process [QR code login + Sound authentication] attacks & mitigation
+
