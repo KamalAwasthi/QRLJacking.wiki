@@ -5,7 +5,7 @@
 
 ***Mohamed Abdelbasset Elnouby***
 
-Information Security Researcher & Penetration Tester
+Information Security Researcher
 
 Seekurity Labs
 
