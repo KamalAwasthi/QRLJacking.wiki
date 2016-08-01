@@ -1,9 +1,9 @@
 ## Recommendations and Mitigations
 Our top recommendation is to just stop using Login with QR code except when it is necessary also there is a lot of ways to mitigate such issue and here is some ways to be used together or standalone:
 
-1. Session Confirmation Action, We recommend implementing a confirmation message/notification displaying characteristic information about the session made by the client/server.
+1. Session Confirmation, We recommend implementing a confirmation message/notification displaying characteristic information about the session made by the client/server.
 
-2. IP Restriction, Restricting any authentication process on different networks (WANs) will minimize the attack window.
+2. IP Restrictions, Restricting any authentication process on different networks (WANs) will minimize the attack window.
 
 3. Location-based Restrictions, Restricting any authentication process based on different locations will minimize the attack window.
 
