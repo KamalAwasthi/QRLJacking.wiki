@@ -1,5 +1,5 @@
 ## Recommendations and Mitigations
-There is a lot of ways to mitigate such issue and here is some ways that we recommend to be used together or standalone:
+Our top recommendation is to just stop using Login with QR code except when it is necessary also there is a lot of ways to mitigate such issue and here is some ways to be used together or standalone:
 
 1. Session Confirmation Action, We recommend implementing a confirmation message/notification displaying characteristic information about the session made by the client/server.
 
@@ -7,7 +7,7 @@ There is a lot of ways to mitigate such issue and here is some ways that we reco
 
 3. Location-based Restrictions, Restricting any authentication process based on different locations will minimize the attack window.
 
-4. Sound-based Authentication, Our top recommendation is to just stop using Login with QR code except when it is necessary also one of the techniques to mitigate this kind of attack [And maintain the same usability level as to not require any additional interaction from the user other than scanning the QR ] is to add sound-based authentication step to the process , we have seen this kind of technology where it is possible to generate unique data and  convert it to audio that can be recognized back into its original form [[SlickLogin](https://en.wikipedia.org/wiki/SlickLogin) and Sound-Proof] so it is possible to include this technology in the process .
+4. Sound-based Authentication, One of the techniques to mitigate this kind of attack [And maintain the same usability level as to not require any additional interaction from the user other than scanning the QR ] is to add sound-based authentication step to the process , we have seen this kind of technology where it is possible to generate unique data and convert it to audio that can be recognized back into its original form [SlickLogin and Sound-Proof] so it is possible to include this technology in the process .
 
 The purposes of this added step is to make sure that scanned QR code is generated in the same physical location as the mobile device that is doing the scan and therefore eliminating the possibility of a remote attacker deceiving the user into scanning his qr code.
 
