@@ -1,5 +1,5 @@
 ## Vulnerable Web Applications and Services
-There is a lot of well-known web applications and Services which are vulnerable to this attack till the date we wrote this paper. Some examples include, but not limited to:
+There is a lot of well-known web applications and Services which are vulnerable to this attack till the date we wrote this paper. Some examples include but not limited to:
 
 ### Chat Applications:
 * WhatsApp
